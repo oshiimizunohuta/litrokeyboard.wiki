@@ -6,7 +6,7 @@
 
 ***
 
-[Web DTM Page](https://ltsnd.bitchunk.net/keybaord) (Please access On PC Browser)  
+[Web DTM Page](https://ltsnd.bitchunk.net/keyboard) (Please access On PC Browser)  
 
 ***
 
